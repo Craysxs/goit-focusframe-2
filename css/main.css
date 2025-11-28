@@ -632,6 +632,7 @@ button {
   line-height: 1.2;
   display: flex;
   text-align: start;
+  gap: 10px;
 }
 .our-mentors > span {
   color: rgba(190, 166, 158, 1);
@@ -936,8 +937,8 @@ button {
   align-items: center;
 }
 .footer-legal {
-  display: flex;
-  flex-direction: column;
+  width: 147px;
+  height: 32px;
 }
 .policys,
 .footer-copyright-text {
@@ -945,6 +946,11 @@ button {
   font-weight: 400;
   font-size: 12px;
   line-height: 1.33333;
+}
+
+.footer-copyright {
+    height: 32px;
+    width: 116px;
 }
 
 /* ================================================= */
@@ -1099,6 +1105,7 @@ button {
     top: 50%;
     transform: translateY(-50%);
     align-items: flex-start;
+    padding-bottom: 40px;
   }
   .hero-icon-div {
     display: grid;
@@ -1132,6 +1139,7 @@ button {
   }
   .hero-link {
     font-size: 14px;
+    margin-left: 20px;
   }
   .hero-icon-href svg {
     width: 18px;
@@ -1139,6 +1147,7 @@ button {
   }
   .hero-icon-href {
     margin-top: -5px;
+    padding-left: 22px;
   }
   .hero-img-tablet {
     margin-top: 46px;
@@ -1370,6 +1379,10 @@ button {
     font-size: 14px;
     line-height: 1.28571;
   }
+  .footer-copyright {
+    height: 36px;
+    width: 134px;
+}
 }
 
 /* ================================================= */
@@ -1531,8 +1544,8 @@ button {
     display: flex;
     flex-direction: column;
     gap: 2px;
-    margin-top: 65px;
-    margin-left: -40px;
+    margin-top: 230px;
+    margin-left: -80px;
   }
   .hero-link {
     font-size: 16px;
@@ -1548,7 +1561,7 @@ button {
     height: 18px;
     fill: none;
     stroke: #f5f5f5;
-    margin-left: -35px;
+    padding-top: 8px;
   }
   .hero-icon-div {
     margin-left: 360px;
@@ -1787,5 +1800,7 @@ button {
   }
   .footer-copyright {
     margin-right: -100px;
-  }
+    height: 36px;
+    width: 134px;
 }
+  }
